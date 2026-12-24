@@ -1,0 +1,36 @@
+{
+ "frames": 100,
+ "size": "64x64",
+ "files": {
+  "boot_anim": {
+   "sha256": "a5e0cf767ea6c47640ab8f533a1d1123aca99d1446193ca0adc4130086480558",
+   "file": "boot_anim.raw565pack",
+   "bytes": 819200
+  },
+  "boot_halloween": {
+   "sha256": "9428a9457cedc2bba65e2f5df1517b5cde9ed2d20bb0b357904a356c1faf4a56",
+   "file": "boot_halloween.raw565pack",
+   "bytes": 819200
+  },
+  "boot_noel": {
+   "sha256": "a75fc95e0bc600e6317e694a242ec1eaa945498b6b2b476529276077cfe3c8e7",
+   "file": "boot_noel.raw565pack",
+   "bytes": 819200
+  },
+  "boot_nouvelan": {
+   "sha256": "19c12a6925a280bebd4cf2b4adf256d3109a1f82457afd8dfb4eabe675595c1b",
+   "file": "boot_nouvelan.raw565pack",
+   "bytes": 819200
+  },
+  "boot_valentin": {
+   "sha256": "57438e6c667d2344be26d9f0e856c794c7c5a684bea231878e8b50bc4a3158e9",
+   "file": "boot_valentin.raw565pack",
+   "bytes": 819200
+  },
+  "boot_paques": {
+   "sha256": "678addc182947232b1e884c459109fb3910d3f23bf49daeddcf64cb96d8095a0",
+   "file": "boot_paques.raw565pack",
+   "bytes": 819200
+  }
+ }
+}
